@@ -1,0 +1,15 @@
+# ParkFlow - Olive Uwineza - Day 1 Frontend
+Smart Parking Made Simple - Kigali Heights Lot
+
+## How to run
+npm install
+npm run dev
+
+## Features
+Login with validation, Dashboard, Slot Grid with filter, Vehicle Entry with duplicate check + photo, Active Sessions with search, Reports with CSV Export
+
+## Roles
+Owner, Manager, Attendant, Cashier
+
+## Deploy
+Vercel / Netlify
